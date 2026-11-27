@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Althea M. Gillego</title>
+    <meta name="theme-color" content="#fff4f8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Nunito:wght@400;600;700;800&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="bg" aria-hidden="true">
+        <div class="orb o1"></div>
+        <div class="orb o2"></div>
+        <div class="orb o3"></div>
+        <div class="grid"></div>
+        <canvas id="stars"></canvas>
+    </div>
+    <div id="glow" aria-hidden="true"></div>
+    <div id="progress" aria-hidden="true"></div>
+
+    <header class="nav" id="nav">
+        <div class="wrap">
+            <a class="logo" href="#" data-go="home" id="logo"><span>Teya</span>.UI</a>
+            <nav class="links" aria-label="Main">
+                <a href="#" data-go="home">Home</a>
+                <a href="#" data-go="about">About</a>
+                <a href="#" data-go="portfolio">Portfolio</a>
+                <a href="#" data-go="contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- HOME -->
+        <section id="home">
+            <div class="wrap hero">
+                <div>
+                    <h1 class="rv" style="--d:80ms"> <span class="l2 grad">Frontend Developer</span>
+                    </h1>
+                    <div class="role rv" style="--d:160ms"><span id="typed"></span><span class="caret"></span></div>
+                    <p class="lead rv" style="--d:240ms" id="heroLead"></p>
+                    <div class="tags rv" style="--d:300ms" id="heroTags"></div>
+                    <div class="cta rv" style="--d:360ms">
+                        <a class="btn primary" href="#" data-go="portfolio">Projects <svg class="i">
+                                <use href="#i-ext" />
+                            </svg></a>
+                        <a class="btn" href="#" data-go="contact">Contact <svg class="i">
+                                <use href="#i-mail" />
+                            </svg></a>
+                    </div>
+                    <div class="socials rv" style="--d:420ms" id="heroSocials"></div>
+                </div>
+                <div class="stage rv right" aria-hidden="true">
+                    <div class="win design">
+                        <div class="bar"><i></i><i></i><i></i><span class="ttl">portfolio.fig</span></div>
+                        <div class="dz">
+                            <div class="tools"><b class="on"></b><b></b><b></b><b></b></div>
+                            <div class="frame">
+                                <span class="fname">Home / 390 &times; 844</span>
+                                <div class="mock">
+                                    <div class="m-nav"><i></i><u></u></div>
+                                    <div class="m-hero"></div>
+                                    <div class="m-ln w80"></div>
+                                    <div class="m-ln w55"></div>
+                                    <div class="m-btn"></div>
+                                </div>
+                                <em class="h h1"></em><em class="h h2"></em><em class="h h3"></em><em class="h h4"></em>
+                            </div>
+                            <div class="side">
+                                <div class="sw"><i style="background:#d6336c"></i><i style="background:#ff8fb8"></i><i
+                                        style="background:#2dd4bf"></i><i style="background:#ffd666"></i></div>
+                                <div class="ty">Aa</div>
+                                <div class="sl"></div>
+                                <div class="sl s2"></div>
+                            </div>
+                            <span class="cursor"><svg viewBox="0 0 16 16">
+                                    <path d="M2 1l11 5-5 1.5L6 13z" />
+                                </svg><b>Teya</b></span>
+                        </div>
+                    </div>
+                    <div class="chip c1">&#9998;</div>
+                    <div class="chip c2">Figma</div>
+                    <div class="chip c3">Prototype &#10022;</div>
+                    <div class="chip c4">&#10003; handoff</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about">
+            <div class="wrap">
+                <div class="sec-head rv">
+                    <h2 class="grad">About Me</h2>
+                    <p>Turning ideas into digital experiences</p>
+                </div>
+                <div class="about">
+                    <div class="rv left">
+                        <h3><span class="grad">Hello, I'm</span><br><span id="aboutName"></span></h3>
+                        <p id="aboutText"></p>
+                        <div class="cta">
+                            <a class="btn primary" id="cvBtn" href="#"><svg class="i">
+                                    <use href="#i-doc" />
+                                </svg> Download CV</a>
+                            <a class="btn ghost" href="#" data-go="portfolio"><svg class="i">
+                                    <use href="#i-code" />
+                                </svg> View Projects</a>
+                        </div>
+                    </div>
+                    <div class="avatar rv right">
+                        <img id="profileImg" alt="Profile photo">
+                    </div>
+                </div>
+                <div class="stats" id="stats"></div>
+            </div>
+        </section>
+
+        <!-- PORTFOLIO -->
+        <section id="portfolio">
+            <div class="wrap">
+                <div class="sec-head rv">
+                    <h2 class="grad">Portfolio Showcase</h2>
+                    <p>Projects and certifications. Each tab is a milestone in my learning path.
+                    </p>
+                </div>
+                <div class="tabs rv" role="tablist" id="tabs">
+                    <span class="pill" id="pill"></span>
+                    <button role="tab" data-tab="0" class="on"><svg class="i">
+                            <use href="#i-code" />
+                        </svg>Projects</button>
+                    <button role="tab" data-tab="1"><svg class="i">
+                            <use href="#i-award" />
+                        </svg>Certificates</button>
+                </div>
+                <div id="panel" class="panel"></div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+            <div class="wrap">
+                <div class="sec-head rv">
+                    <h2 class="grad">Contact Me</h2>
+                    <p>Got a question? Send me a message and I'll get back to you soon.</p>
+                </div>
+                <div class="contact">
+                    <div class="box rv left">
+                        <h3 class="grad">Get in Touch</h3>
+                        <p>Have something to discuss? Send me a message and let's talk.</p>
+                        <form id="msgForm" novalidate style="display:grid;gap:14px">
+                            <div class="input"><svg class="i">
+                                    <use href="#i-user" />
+                                </svg><input id="mName" type="text" placeholder="Your Name" autocomplete="name"
+                                    aria-label="Your name"></div>
+                            <div class="input"><svg class="i">
+                                    <use href="#i-mail" />
+                                </svg><input id="mEmail" type="email" placeholder="Your Email" autocomplete="email"
+                                    aria-label="Your email"></div>
+                            <div class="input"><svg class="i">
+                                    <use href="#i-msg" />
+                                </svg><textarea id="mText" placeholder="Your Message"
+                                    aria-label="Your message"></textarea></div>
+                            <div class="err" id="mErr" role="alert"></div>
+                            <button class="btn primary" type="submit"><svg class="i">
+                                    <use href="#i-send" />
+                                </svg> Send Message</button>
+                        </form>
+                        <div class="conn" id="connect"></div>
+                    </div>
+
+                    <div class="box rv right" style="--d:120ms">
+                        <div class="ch"><span class="ic"><svg class="i">
+                                    <use href="#i-msg" />
+                                </svg></span>
+                            <h3>Comments <span id="cCount">(0)</span></h3>
+                        </div>
+                        <form id="cForm" novalidate style="display:grid;gap:14px">
+                            <div class="field"><label for="cName">Name <em>*</em></label><input id="cName" type="text"
+                                    placeholder="Enter your name" maxlength="40"></div>
+                            <div class="field"><label for="cText">Message <em>*</em></label><textarea id="cText"
+                                    placeholder="Write your message here..." maxlength="500"></textarea></div>
+                            <div class="field"><label>Profile Photo <span>(optional)</span></label>
+                                <div class="file" id="fileBox">
+                                    <input id="cPhoto" type="file" accept="image/*">
+                                    <label for="cPhoto" class="btn pick" style="cursor:pointer"><svg class="i">
+                                            <use href="#i-img" />
+                                        </svg><span id="fileLbl">Choose Profile Photo</span></label>
+                                    <span id="fileHint">Max file size: 5MB</span>
+                                </div>
+                            </div>
+                            <div class="err" id="cErr" role="alert"></div>
+                            <button class="btn primary" type="submit"><svg class="i">
+                                    <use href="#i-send" />
+                                </svg> Post Comment</button>
+                        </form>
+                        <div class="clist" id="clist"></div>
+                        <div class="note">Comments are saved in this browser only. Connect a database to share them with
+                            visitors.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- PROJECT DETAIL -->
+    <div id="detail" hidden>
+        <div class="wrap" id="detailBody"></div>
+    </div>
+
+    <footer>
+        <div class="wrap">© <span id="yr"></span> <span id="footName"></span>. All rights reserved.</div>
+    </footer>
+
+    <!-- chooser -->
+    <div id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+        <div class="sheet">
+            <button class="x" id="mClose" aria-label="Close"><svg class="i">
+                    <use href="#i-x" />
+                </svg></button>
+            <div class="thumb" id="mThumb"></div>
+            <h3 id="mTitle"></h3>
+            <p>Choose how you want to look at this project.</p>
+            <div class="opts">
+                <a class="btn primary" id="mDemo" target="_blank" rel="noopener"><svg class="i">
+                        <use href="#i-ext" />
+                    </svg> Live Demo</a>
+                <button class="btn" id="mDetail"><svg class="i">
+                        <use href="#i-doc" />
+                    </svg> Details</button>
+            </div>
+        </div>
+    </div>
+    <!-- certificate zoom -->
+    <div id="zoom" role="dialog" aria-modal="true" aria-label="Certificate preview">
+        <button class="x" id="zoomClose" aria-label="Close"><svg class="i">
+                <use href="#i-x" />
+            </svg></button>
+        <img id="zoomImg" alt="">
+    </div>
+    <div id="toast" role="status"></div>
+
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-ext" viewBox="0 0 24 24">
+            <path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" />
+        </symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="m3 7 9 6 9-6" />
+        </symbol>
+        <symbol id="i-doc" viewBox="0 0 24 24">
+            <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" />
+            <path d="M14 3v5h5M9 13h6M9 17h6" />
+        </symbol>
+        <symbol id="i-code" viewBox="0 0 24 24">
+            <path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 5l-4 14" />
+        </symbol>
+        <symbol id="i-award" viewBox="0 0 24 24">
+            <circle cx="12" cy="9" r="6" />
+            <path d="m8.5 14-1.5 7 5-3 5 3-1.5-7" />
+        </symbol>
+        <symbol id="i-layers" viewBox="0 0 24 24">
+            <path d="m12 3 9 5-9 5-9-5zM3 13l9 5 9-5" />
+        </symbol>
+        <symbol id="i-globe" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" />
+        </symbol>
+        <symbol id="i-user" viewBox="0 0 24 24">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 21c1-5 4-7 8-7s7 2 8 7" />
+        </symbol>
+        <symbol id="i-msg" viewBox="0 0 24 24">
+            <path d="M4 5h16v11H9l-5 4z" />
+        </symbol>
+        <symbol id="i-send" viewBox="0 0 24 24">
+            <path d="M21 3 10 14M21 3l-7 18-4-7-7-4z" />
+        </symbol>
+        <symbol id="i-img" viewBox="0 0 24 24">
+            <rect x="3" y="4" width="18" height="16" rx="2" />
+            <circle cx="9" cy="10" r="2" />
+            <path d="m21 16-5-5-9 9" />
+        </symbol>
+        <symbol id="i-star" viewBox="0 0 24 24">
+            <path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" />
+        </symbol>
+        <symbol id="i-back" viewBox="0 0 24 24">
+            <path d="M19 12H5M11 6l-6 6 6 6" />
+        </symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+        </symbol>
+        <symbol id="i-x" viewBox="0 0 24 24">
+            <path d="M6 6l12 12M18 6 6 18" />
+        </symbol>
+        <symbol id="i-share" viewBox="0 0 24 24">
+            <circle cx="6" cy="12" r="2.5" />
+            <circle cx="18" cy="6" r="2.5" />
+            <circle cx="18" cy="18" r="2.5" />
+            <path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6" />
+        </symbol>
+    </svg>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
